@@ -9,5 +9,6 @@ Ku Polls is a poll application on the website. for KU staff and students to cond
 [Requirement](https://github.com/KongtappV/ku-polls/wiki/Requirement)
 
 * [Iteration 1 Plan](https://github.com/KongtappV/ku-polls/wiki/Iteration-1-Plan)
+* [Iteration 2 Plan](https://github.com/KongtappV/ku-polls/wiki/Iteration-2-Plan)
 
 [Vision Statement](https://github.com/KongtappV/ku-polls/wiki/Vision%20Statement)
